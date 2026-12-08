@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "nombre": "Mesa de pino macizo",
+    "categoria": "Muebles",
+    "precio": 80000,
+    "estado": "Disponible",
+    "imagen": "fotos/mesa.jpg",
+    "descripcion": "Mesa de comedor en excelente estado."
+  },
+  {
+    "id": 2,
+    "nombre": "Taladro Bosch",
+    "categoria": "Herramientas",
+    "precio": 45000,
+    "estado": "Disponible",
+    "imagen": "fotos/taladro.jpg",
+    "descripcion": "Taladro percutor Bosch."
+  },
+  {
+    "id": 3,
+    "nombre": "TV Samsung 43",
+    "categoria": "Electrónica",
+    "precio": 250000,
+    "estado": "Vendido",
+    "imagen": "fotos/tv.jpg",
+    "descripcion": "Smart TV Full HD."
+  }
+]
