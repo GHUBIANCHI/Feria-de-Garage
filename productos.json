@@ -1,9 +1,9 @@
 [
   {
     "id": 1,
-    "nombre": "Mesa de pino macizo",
-    "categoria": "Muebles",
-    "precio": 80000,
+    "nombre": "TV Philips 32'' OPORTUNIDAD",
+    "categoria": "Electrodomesticos",
+    "precio": 150000,
     "estado": "Disponible",
     "imagen": "fotos/mesa.jpg",
     "descripcion": "Mesa de comedor en excelente estado."
